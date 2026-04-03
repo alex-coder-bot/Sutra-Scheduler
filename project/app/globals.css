@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Natural Calm Palette: Ghibli-inspired Sage & Cream */
+    --background: 70 30% 96%;    /* Very soft cream/beige */
+    --foreground: 160 10% 20%;   /* Dark forest grey/green text */
+
+    --card: 70 20% 98%;
+    --card-foreground: 160 10% 20%;
+
+    --popover: 70 30% 98%;
+    --popover-foreground: 160 10% 20%;
+
+    --primary: 142 40% 45%;      /* Natural Sage Green */
+    --primary-foreground: 70 30% 98%;
+
+    --secondary: 35 25% 90%;     /* Soft Sand/Wood */
+    --secondary-foreground: 160 10% 20%;
+
+    --muted: 70 10% 90%;
+    --muted-foreground: 160 5% 45%;
+
+    --accent: 45 60% 85%;       /* Soft Sun Yellow */
+    --accent-foreground: 160 10% 20%;
+
+    --destructive: 0 50% 50%;
+    --destructive-foreground: 70 30% 98%;
+
+    --border: 142 20% 85%;
+    --input: 142 20% 85%;
+    --ring: 142 40% 45%;
+
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(142, 30%, 90%, 0.5) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsla(35, 30%, 90%, 0.5) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+}
